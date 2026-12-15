@@ -301,8 +301,16 @@ awful.key({ modkey }, "Print", function ()
               {description = "view previous", group = "tag"}),
     awful.key({ modkey,           }, "Right",  awful.tag.viewnext,
               {description = "view next", group = "tag"}),
-    awful.key({ modkey,           }, "Escape", awful.tag.history.restore,
-              {description = "go back", group = "tag"}),
+    awful.key({ modkey,           }, "Escape", function () awful.spawn.with_shell("~/.local/bin/powermenu") end,
+              {description = "power menu", group = "launcher"}),
+    awful.key({ modkey, "Shift"   }, "b", function () awful.spawn("firefox") end,
+              {description = "open firefox", group = "launcher"}),
+    awful.key({ modkey, "Shift"   }, "n", function () awful.spawn("xfce4-terminal -e nvim") end,
+              {description = "open nvim", group = "launcher"}),
+    awful.key({ modkey, "Control" }, "t", function () awful.spawn("xfce4-terminal -e btop") end,
+              {description = "open btop", group = "launcher"}),
+    awful.key({ modkey, "Shift"   }, "s", function () awful.spawn.with_shell("maim -s | xclip -selection clipboard -t image/png") end,
+              {description = "screenshot selection to clipboard", group = "screenshot"}),
 
     awful.key({ "Mod1" }, "Tab",
         function ()
@@ -660,6 +668,7 @@ end)
 -- Thick Red Border for Active Window
 beautiful.border_width = 4
 beautiful.border_focus  = "#ff0000"
+beautiful.useless_gap = 5
 
 -- Anti-Tear Startup (The Turbo Version)
 awful.spawn.with_shell("pkill picom; picom --backend glx --vsync --use-damage --glx-no-stencil &")

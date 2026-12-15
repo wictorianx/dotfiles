@@ -1,12 +1,55 @@
 configuration {
-    modi: "drun,window";
+    modi: "drun,run,window";
     show-icons: true;
-    icon-theme: "Papirus-Light";
-    terminal: "xfce4-terminal";
-    drun-display-format: "{name}";
-    location: 0;         /* 0 is Center */
-    yoffset: 0;          /* Reset offset from top bar */
-    xoffset: 0;
-    hide-scrollbar: true;
 }
-@theme "gruvbox-light-hard"
+
+* {
+    background-color: #1e1e2e;
+    text-color: #cdd6f4;
+    border-color: #313244;
+    font: "monospace 11";
+}
+
+window {
+    background-color: #1e1e2e;
+    border: 2px;
+    border-color: #cdd6f4;
+    padding: 12px;
+}
+
+mainbox {
+    background-color: #1e1e2e;
+}
+
+inputbar {
+    background-color: #1e1e2e;
+    text-color: #cdd6f4;
+    padding: 4px 0px 8px 0px;
+}
+
+prompt, entry {
+    background-color: #1e1e2e;
+    text-color: #cdd6f4;
+}
+
+listview {
+    background-color: #1e1e2e;
+    lines: 6;
+    scrollbar: false;
+}
+
+element {
+    background-color: #1e1e2e;
+    text-color: #cdd6f4;
+    padding: 4px 8px;
+}
+
+element selected {
+    background-color: #313244;
+    text-color: #cdd6f4;
+}
+
+element-text, element-icon {
+    background-color: inherit;
+    text-color: inherit;
+}
