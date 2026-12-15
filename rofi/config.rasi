@@ -1,0 +1,12 @@
+configuration {
+    modi: "drun,window";
+    show-icons: true;
+    icon-theme: "Papirus-Light";
+    terminal: "xfce4-terminal";
+    drun-display-format: "{name}";
+    location: 0;         /* 0 is Center */
+    yoffset: 0;          /* Reset offset from top bar */
+    xoffset: 0;
+    hide-scrollbar: true;
+}
+@theme "gruvbox-light-hard"
